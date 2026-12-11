@@ -35,12 +35,18 @@ export const carriageLiner: Product[] = [
   {
     name: 'Q дно',
     code: '27-1',
-    price: 5,
+    price: 5.5,
   },
 
   {
     name: 'Q фартух',
     code: '27-2',
-    price: 4,
+    price: 4.7,
+  },
+
+    {
+    name: 'Q верх/клапан',
+    code: '27-3',
+    price: 5,
   },
 ];
